@@ -1,19 +1,47 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
   "cleanUrls": true,
   "trailingSlash": false,
-  "routes": [
+  "redirects": [
     {
-      "src": "/index",
-      "dest": "/"
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/uk",
+      "destination": "/uk/uk"
     },
     {
-      "handle": "filesystem"
+      "source": "/politics",
+      "destination": "/politics/politics"
     },
     {
-      "src": "/(.*)",
-      "status": 404,
-      "dest": "/404.html"
+      "source": "/investigations",
+      "destination": "/investigations/investigations"
+    },
+    {
+      "source": "/business",
+      "destination": "/business/business"
+    },
+    {
+      "source": "/world",
+      "destination": "/world/world"
+    },
+    {
+      "source": "/culture",
+      "destination": "/culture/culture"
+    },
+    {
+      "source": "/tech",
+      "destination": "/tech/tech"
+    },
+    {
+      "source": "/sports",
+      "destination": "/sports/sports"
     }
   ]
 }

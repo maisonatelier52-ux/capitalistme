@@ -2408,3 +2408,22 @@ a.category-link:hover {
 .hover-link:focus::after {
     width: 100%;
 }
+/* ==========================================================
+   Mobile-only top spacing correction for article & author pages.
+   The regular article template previously used a 60px top margin,
+   and author profiles used 3rem (48px) top padding on <main>.
+   Keep desktop spacing and the separate Alina Habba article
+   (.am-page / .am-wrap) unchanged.
+   ========================================================== */
+@media screen and (max-width: 768px) {
+  /* Standard news detail pages (all .aether-article-section pages) */
+  main > .aether-article-section {
+    margin-top: 12px;
+  }
+
+  /* Author profile pages only; matches the existing author-card
+     direct child without changing unrelated main elements. */
+  main:has(> .author-card) {
+    padding-top: 12px;
+  }
+}
