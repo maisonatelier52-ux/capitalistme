@@ -3,7 +3,7 @@
   
   <url>
     <loc>https://www.capitalistme.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
   </url>
   <!-- Static information pages -->
@@ -464,8 +464,13 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/culture</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/culture/paul-ogrady-gimmick-exhibition-williamson-art-gallery-birkenhead-2026</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.capitalistme.com/culture/bob-harris-stand-by-me-royal-albert-hall-tribute-concerts-2026</loc>
@@ -684,7 +689,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/oliver-marston</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
