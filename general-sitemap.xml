@@ -3,7 +3,7 @@
   
   <url>
     <loc>https://www.capitalistme.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
   </url>
   <!-- Static information pages -->
@@ -294,8 +294,13 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/business</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/business/uk-economy-flatlines-october-2026-gdp-energy-costs-bank-of-england-rate-decision</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.capitalistme.com/business/capita-shares-crash-ceo-quits-civil-service-pension-contingency-plans-2026</loc>
@@ -674,7 +679,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/marcus-ellington</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
