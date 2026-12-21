@@ -263,6 +263,28 @@
   ]
 }
 </script>
+<style>
+/* Responsive article grid (this author page only) */
+.latest-news .news-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.latest-news .news-card { min-width: 0; overflow-wrap: break-word; }
+.latest-news .news-card:nth-child(4n) { border-right: none; }
+.latest-news .news-card img { display: block; width: 100%; height: auto; aspect-ratio: 640 / 476; object-fit: cover; overflow: hidden; }
+@media (max-width: 1200px) {
+  .latest-news .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .latest-news .news-card { padding-right: 18px; }
+  .latest-news .news-card:nth-child(3n) { border-right: none; padding-right: 0; }
+}
+@media (max-width: 900px) {
+  .latest-news .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .latest-news .news-card:nth-child(n) { border-right: 1px solid #ddd; padding-right: 18px; }
+  .latest-news .news-card:nth-child(2n) { border-right: none; padding-right: 0; }
+}
+@media (max-width: 600px) {
+  .latest-news .news-grid { grid-template-columns: minmax(0, 1fr); }
+  .latest-news .news-card:nth-child(n) { border-right: none; padding: 0 0 20px; border-bottom: 1px solid #ddd; }
+  .latest-news .news-card:last-child { border-bottom: none; }
+}
+</style>
 </head>
 <body>
 
@@ -510,6 +532,20 @@
       <div class="tags">
         <span><a href="../uk/uk.html" title="U.K" class="category-link">U.K</a></span>
       </div>
+      <h3><a href="../uk/house-of-lords-abolition-senate-nations-regions-burnham-plan-2026.html" title="Burnham Plan to Abolish House of Lords Draws Pushback and a Rare Palace Response">Burnham Plan to Abolish House of Lords Draws Pushback and a Rare Palace Response</a></h3>
+      <p>
+        Andy Burnham wants an elected Senate of the Nations and Regions to replace the House of Lords, drawing criticism from peers and the Conservatives and a rare response from Buckingham Palace.
+      </p>
+      <img src="../uploads/house-of-lords-abolition-senate-nations-regions-burnham-plan-2026.webp" alt="The Houses of Parliament beside the River Thames as the government sets out plans to replace the House of Lords with an elected Senate" loading="lazy">
+      <div class="author">
+        <span>21 DECEMBER 2026</span>
+      </div>
+    </article>
+    <!-- CARD PREV -->
+    <article class="news-card">
+      <div class="tags">
+        <span><a href="../uk/uk.html" title="U.K" class="category-link">U.K</a></span>
+      </div>
       <h3><a href="../uk/uk-sanctions-fsb-centre-16-russia-energy-cyber-attack-burnham-2026.html" title="UK Sanctions Russian FSB Unit Over First Known State Cyber-Attack on British Energy Sector">UK Sanctions Russian FSB Unit Over First Known State Cyber-Attack on British Energy Sector</a></h3>
       <p>
         Andy Burnham says Russia’s FSB Centre 16 almost certainly hit a UK energy target in June, the first such attack by the Russian state, as Britain sanctions the unit and the PM arrives at the G20 in Miami.
@@ -561,9 +597,7 @@
         <span>16 NOVEMBER 2026</span>
       </div>
     </article>
-  </div>
-  <br>
-  <div class="news-grid">
+
     <!-- CARD PREV 0 -->
     <article class="news-card">
       <div class="tags">

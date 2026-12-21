@@ -3,7 +3,7 @@
   
   <url>
     <loc>https://www.capitalistme.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <!-- Static information pages -->
@@ -69,8 +69,13 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/uk</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/uk/house-of-lords-abolition-senate-nations-regions-burnham-plan-2026</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.capitalistme.com/uk/uk-sanctions-fsb-centre-16-russia-energy-cyber-attack-burnham-2026</loc>
@@ -609,8 +614,13 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/sports</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/sports/arsenal-3-2-manchester-united-bottom-premier-league-christmas-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.capitalistme.com/sports/liverpool-4-2-bournemouth-carabao-cup-munoz-double-semi-final-2026</loc>
@@ -709,7 +719,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/lucas-harrington</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
@@ -729,7 +739,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/ethan-calderwood</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
