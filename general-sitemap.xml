@@ -3,7 +3,7 @@
   
   <url>
     <loc>https://www.capitalistme.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <!-- Static information pages -->
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/politics</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
@@ -574,7 +574,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/tech</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
@@ -749,7 +749,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/amelia-redford</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
@@ -764,7 +764,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/isabelle-crowley</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
@@ -776,5 +776,15 @@
     <loc>https://www.capitalistme.com/authors/sofia-trentham</loc>
     <lastmod>2026-01-27</lastmod>
     <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/politics/miliband-uk-cannot-support-trump-cuba-strike-international-law-2026</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/tech/vodafone-uk-data-breach-bank-details-25000-customers-2026</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
