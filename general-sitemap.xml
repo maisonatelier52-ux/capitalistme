@@ -3,7 +3,7 @@
   
   <url>
     <loc>https://www.capitalistme.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>1.0</priority>
   </url>
   <!-- Static information pages -->
@@ -309,8 +309,18 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/business</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/business/barclays-uk-consumer-card-spending-2026-annual-rise-cautious-shoppers</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.capitalistme.com/business/nationwide-uk-house-prices-fall-december-2026-forecast-2027</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.capitalistme.com/business/uk-retail-sales-november-2026-black-friday-gta-6-consumer-confidence</loc>
@@ -754,7 +764,7 @@
   </url>
   <url>
     <loc>https://www.capitalistme.com/authors/marcus-ellington</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.1</priority>
   </url>
   <url>
